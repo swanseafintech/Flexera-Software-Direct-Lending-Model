@@ -2,7 +2,7 @@
 
 **Recommendation: lend at 475bps over the base rate, only with a leverage covenant, an addback cap and a larger cash sweep. About 60% confident.**
 
-A student credit model of the August 2025 recapitalisation of Flexera Software (sponsor: Thoma Bravo; lead lender: KKR). Built from public information. Work in progress. Not investment advice, and not affiliated with any company named.
+A student credit model of the August 2025 recapitalisation of Flexera Software (sponsor: Thoma Bravo; lead lender: KKR). Built from public information. Not investment advice, and not affiliated with any company named.
 
 ## Base case and downside
 
